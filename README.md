@@ -6,20 +6,23 @@ Manual functional, exploratory and UI testing of the [Sauce Demo](https://www.sa
 
 📄 **Start here: [Test Summary Report](TEST-SUMMARY.md)**
 
+🌐 **Browse the test case workbook online (no Excel needed): https://patrik-qa-dev.github.io/saucedemo-manual-testing/**
+
 ## What is in this repository
 
 | | |
 |---|---|
 | [`TEST-SUMMARY.md`](TEST-SUMMARY.md) | Scope, approach, results, top bugs, risks and recommendations, on one page |
 | [`bugs/BUG-REPORTS.md`](bugs/BUG-REPORTS.md) | 65 detailed bug reports: severity, user, component, link to the exact test step, numbered steps to reproduce, expected and actual result, console errors, impact and evidence |
-| [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) | The test case workbook: Summary, 9 test suites, Bugs, Coverage matrix |
+| [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) | The test case workbook: Summary, 9 test suites, Bugs, Coverage matrix – also [viewable online](https://patrik-qa-dev.github.io/saucedemo-manual-testing/) |
+| [`docs/index.html`](docs/index.html) | Browser view of the workbook with tabs and clickable bug → test step links (published with GitHub Pages) |
 | [`evidence/`](evidence/) | Screenshots, a sample generated PDF receipt and a screen recording of a checkout bug ([`cannot_type.mp4`](evidence/cannot_type.mp4)) |
 
 ## Highlights
 
 - **5 users × 18 areas** covered: `standard_user`, `problem_user`, `error_user`, `visual_user`, `performance_glitch_user`
 - **Hidden page found:** `/inventory-long.html` is not linked anywhere in the UI. I found it by analysing the application's routes, tested it, and it contains a critical checkout bug.
-- **Baseline UI comparison:** the layout of every page was recorded with `standard_user` and compared automatically with every other user. Every visual bug was reported with exact pixel positions.
+- **Baseline UI comparison:** the layout of every page was recorded with `standard_user` and compared automatically with every other user. Moved, resized or changed elements were reported with their measured positions and sizes.
 - **Video evidence:** [`evidence/cannot_type.mp4`](evidence/cannot_type.mp4) shows the `problem_user` checkout bug, where the Last Name typed into the form ends up in the First Name field.
 - **Beyond the happy path:** direct URL access, empty orders, non-existent products, session expiry, keyboard use, console errors and the content of the generated PDF receipts.
 

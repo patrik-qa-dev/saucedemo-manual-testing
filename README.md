@@ -1,0 +1,44 @@
+# Sauce Demo – Manual Testing
+
+Manual functional, exploratory and UI testing of the [Sauce Demo](https://www.saucedemo.com) web shop with all of its demo users.
+
+![Test steps](https://img.shields.io/badge/test%20steps-186-blue) ![Passed](https://img.shields.io/badge/passed-121-brightgreen) ![Bugs](https://img.shields.io/badge/bugs%20found-65-red) ![Users](https://img.shields.io/badge/users%20covered-5-informational)
+
+📄 **Start here: [Test Summary Report](TEST-SUMMARY.md)**
+
+## What is in this repository
+
+| | |
+|---|---|
+| [`TEST-SUMMARY.md`](TEST-SUMMARY.md) | Scope, approach, results, top bugs, risks and recommendations, on one page |
+| [`bugs/BUG-REPORTS.md`](bugs/BUG-REPORTS.md) | 65 detailed bug reports: severity, user, component, link to the exact test step, numbered steps to reproduce, expected and actual result, console errors, impact and evidence |
+| [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) | The test case workbook: Summary, 9 test suites, Bugs, Coverage matrix |
+| [`evidence/`](evidence/) | Screenshots, a sample generated PDF receipt and a screen recording of a checkout bug ([`cannot_type.mp4`](evidence/cannot_type.mp4)) |
+
+## Highlights
+
+- **5 users × 18 areas** covered: `standard_user`, `problem_user`, `error_user`, `visual_user`, `performance_glitch_user`
+- **Hidden page found:** `/inventory-long.html` is not linked anywhere in the UI. I found it by analysing the application's routes, tested it, and it contains a critical checkout bug.
+- **Baseline UI comparison:** the layout of every page was recorded with `standard_user` and compared automatically with every other user. Every visual bug was reported with exact pixel positions.
+- **Video evidence:** [`evidence/cannot_type.mp4`](evidence/cannot_type.mp4) shows the `problem_user` checkout bug, where the Last Name typed into the form ends up in the First Name field.
+- **Beyond the happy path:** direct URL access, empty orders, non-existent products, session expiry, keyboard use, console errors and the content of the generated PDF receipts.
+
+## Test case workbook structure
+
+| Tab | Content |
+|---|---|
+| Summary | Test round, version, platform, status of every suite (auto-calculated), bug count |
+| 1 Login … 5 Logout | Functional test suites. Each step has Expected and Actual results and a Passed/Failed status |
+| 6 Special Users | The same flows with every demo user (bug hunting) |
+| 7 Edge Cases | Invalid data, direct URLs, hidden page, PDF receipt, session and keyboard handling |
+| Bugs | All failed steps with severity |
+| Coverage | Users × areas matrix |
+
+## Related repositories
+
+- **Playwright E2E framework:** automated tests that mirror these test cases one to one, including visual regression tests *(link coming soon)*
+- **Cypress E2E framework** *(link coming soon)*
+
+---
+
+*Manual testing by an ISTQB-certified QA engineer. Feel free to reach out if you need a structured test round like this for your product.*

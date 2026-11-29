@@ -69,4 +69,4 @@ test that is expected to fail until the bug is fixed:
 
 ---
 
-*Manual testing by an ISTQB-certified QA engineer. Feel free to reach out if you need a structured test round like this for your product.*
+*Manual testing by an ISTQB-certified QA engineer. Feel free to reach out if you need structured testing like this for your product – with detailed, customer-friendly reports.*

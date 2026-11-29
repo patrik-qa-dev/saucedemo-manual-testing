@@ -17,7 +17,7 @@ of its demo users. The test cases and the bugs found here are the basis of the
 [Playwright report](https://patrik-qa-dev.github.io/saucedemo-automation-testing/playwright/) ·
 [Cypress report](https://patrik-qa-dev.github.io/saucedemo-automation-testing/cypress/)
 
-📄 **Start here: [Test Summary Report](TEST-SUMMARY.md)**
+📄 **Start here:** [Test Plan](TEST-PLAN.md) → [Test Summary Report](TEST-SUMMARY.md)
 
 ---
 
@@ -25,6 +25,7 @@ of its demo users. The test cases and the bugs found here are the basis of the
 
 | | |
 |---|---|
+| [`TEST-PLAN.md`](TEST-PLAN.md) | Objective, scope, approach, environment, entry / exit criteria, bug classification, risks and deliverables |
 | [`TEST-SUMMARY.md`](TEST-SUMMARY.md) | Scope, approach, results, top bugs, risks and recommendations, on one page |
 | [`bugs/BUG-REPORTS.md`](bugs/BUG-REPORTS.md) | 64 detailed bug reports: severity, user, component, link to the exact test step, numbered steps to reproduce, expected and actual result, console errors, impact and evidence |
 | [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) | The test case workbook: Summary, 9 test suites, Bugs, Coverage matrix – also [viewable online](https://patrik-qa-dev.github.io/saucedemo-manual-testing/) |

@@ -6,6 +6,7 @@
 | **Test round** | Round 1 · 2026-11-28 |
 | **Test type** | Manual functional, exploratory and UI testing |
 | **Environment** | Chromium 156 (64-bit), Windows, desktop viewport (1280×900 for the UI comparison) |
+| **Test plan** | [`TEST-PLAN.md`](TEST-PLAN.md) |
 | **Test basis** | 9 test suites, 185 test steps → [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) · [online](https://patrik-qa-dev.github.io/saucedemo-manual-testing/) |
 | **Automated tests** | The same 185 steps automated 1:1 with Playwright and Cypress → [saucedemo-automation-testing](https://github.com/patrik-qa-dev/saucedemo-automation-testing) · live reports: [Playwright](https://patrik-qa-dev.github.io/saucedemo-automation-testing/playwright/), [Cypress](https://patrik-qa-dev.github.io/saucedemo-automation-testing/cypress/) |
 
@@ -81,6 +82,7 @@ Detailed reports with steps to reproduce: [`bugs/BUG-REPORTS.md`](bugs/BUG-REPOR
 
 | File | Content |
 |---|---|
+| [`TEST-PLAN.md`](TEST-PLAN.md) | Objective, scope, approach, entry / exit criteria, risks |
 | [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) | Summary, 9 suites (185 steps), Bugs (64), Coverage matrix |
 | [`bugs/BUG-REPORTS.md`](bugs/BUG-REPORTS.md) | 64 detailed bug reports, sorted by severity, each with a link to its test step |
 | [`evidence/`](evidence/) | Screenshots, a sample PDF receipt and a screen recording of the `problem_user` checkout bug |

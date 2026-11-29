@@ -1,12 +1,25 @@
 # Sauce Demo – Manual Testing
 
-Manual functional, exploratory and UI testing of the [Sauce Demo](https://www.saucedemo.com) web shop with all of its demo users.
+![Test steps](https://img.shields.io/badge/test%20steps-185-blue)
+![Passed](https://img.shields.io/badge/passed-121-brightgreen)
+![Bugs](https://img.shields.io/badge/bugs%20found-64-red)
+![Users](https://img.shields.io/badge/users%20covered-5-informational)
 
-![Test steps](https://img.shields.io/badge/test%20steps-185-blue) ![Passed](https://img.shields.io/badge/passed-121-brightgreen) ![Bugs](https://img.shields.io/badge/bugs%20found-64-red) ![Users](https://img.shields.io/badge/users%20covered-5-informational)
+Manual functional, exploratory and UI testing of the **[Sauce Demo](https://www.saucedemo.com)** web shop with all
+of its demo users. The test cases and the bugs found here are the basis of the
+[automated tests](https://github.com/patrik-qa-dev/saucedemo-automation-testing), which mirror them 1:1.
+
+📊 **Live test case workbook (no Excel needed):** https://patrik-qa-dev.github.io/saucedemo-manual-testing/
+
+![Test case workbook online](docs/img/workbook-screenshot.png)
+
+🔗 **Related:** [Test automation (Playwright & Cypress)](https://github.com/patrik-qa-dev/saucedemo-automation-testing) ·
+[Playwright report](https://patrik-qa-dev.github.io/saucedemo-automation-testing/playwright/) ·
+[Cypress report](https://patrik-qa-dev.github.io/saucedemo-automation-testing/cypress/)
 
 📄 **Start here: [Test Summary Report](TEST-SUMMARY.md)**
 
-🌐 **Browse the test case workbook online (no Excel needed): https://patrik-qa-dev.github.io/saucedemo-manual-testing/**
+---
 
 ## What is in this repository
 
@@ -18,6 +31,8 @@ Manual functional, exploratory and UI testing of the [Sauce Demo](https://www.sa
 | [`docs/index.html`](docs/index.html) | Browser view of the workbook with tabs and clickable bug → test step links (published with GitHub Pages) |
 | [`evidence/`](evidence/) | Screenshots, a sample generated PDF receipt and a screen recording of a checkout bug ([`cannot_type.mp4`](evidence/cannot_type.mp4)) |
 
+---
+
 ## Highlights
 
 - **5 users × 18 areas** covered: `standard_user`, `problem_user`, `error_user`, `visual_user`, `performance_glitch_user`
@@ -25,6 +40,8 @@ Manual functional, exploratory and UI testing of the [Sauce Demo](https://www.sa
 - **Baseline UI comparison:** the layout of every page was recorded with `standard_user` and compared automatically with every other user. Moved, resized or changed elements were reported with their measured positions and sizes.
 - **Video evidence:** [`evidence/cannot_type.mp4`](evidence/cannot_type.mp4) shows the `problem_user` checkout bug, where the Last Name typed into the form ends up in the First Name field.
 - **Beyond the happy path:** direct URL access, empty orders, non-existent products, session expiry, keyboard use, console errors and the content of the generated PDF receipts.
+
+---
 
 ## Test case workbook structure
 
@@ -37,10 +54,17 @@ Manual functional, exploratory and UI testing of the [Sauce Demo](https://www.sa
 | Bugs | All failed steps with severity |
 | Coverage | Users × areas matrix |
 
-## Related repositories
+---
 
-- **Playwright E2E framework:** automated tests that mirror these test cases one to one, including visual regression tests *(link coming soon)*
-- **Cypress E2E framework** *(link coming soon)*
+## From manual testing to automation
+
+Every test case of this workbook is automated twice, with the same numbering, and every bug is an automated
+test that is expected to fail until the bug is fixed:
+
+| | Repository / report |
+|---|---|
+| Playwright + TypeScript | [framework](https://github.com/patrik-qa-dev/saucedemo-automation-testing/tree/main/playwright-e2e-framework) · [live report](https://patrik-qa-dev.github.io/saucedemo-automation-testing/playwright/) |
+| Cypress + TypeScript | [framework](https://github.com/patrik-qa-dev/saucedemo-automation-testing/tree/main/cypress-e2e-framework) · [live report](https://patrik-qa-dev.github.io/saucedemo-automation-testing/cypress/) |
 
 ---
 

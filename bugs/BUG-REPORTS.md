@@ -99,6 +99,7 @@
 | **User(s)** | problem_user |
 | **Component** | Checkout: Your Information |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 13](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r13) – Click on the "Continue" button. |
 | **Status** | Open |
 
 **Preconditions**
@@ -133,6 +134,7 @@ Video: [`../evidence/cannot_type.mp4`](../evidence/cannot_type.mp4)
 | **User(s)** | error_user |
 | **Component** | Checkout: Overview › Finish |
 | **Test case** | 6 Special Users › Verify the application with error_user |
+| **Test step** | [6 Special Users › row 45](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r45) – Click on the "Finish" button. |
 | **Status** | Open |
 
 **Preconditions**
@@ -167,6 +169,7 @@ Nothing happens, the user stays on the Overview page.
 | **User(s)** | error_user → visual_user |
 | **Component** | Logout / Cart storage |
 | **Test case** | 6 Special Users › Verify that carts are separated between users |
+| **Test step** | [6 Special Users › row 74](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r74) – Log in as "visual_user" and check the cart. |
 | **Status** | Open |
 
 **Preconditions**
@@ -202,6 +205,7 @@ The cart contains the 3 products of error_user (badge **3**). The cart is stored
 | **User(s)** | standard_user (the item can also be added with visual_user and performance_glitch_user) |
 | **Component** | Cart / Checkout: Overview |
 | **Test case** | 7 Edge Cases › Verify a non-existent product |
+| **Test step** | [7 Edge Cases › row 19](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r19) – Click on "Add to cart", open the cart and continue to the Overview. |
 | **Status** | Open |
 
 **Preconditions**
@@ -238,6 +242,7 @@ The badge shows **1** but the cart page is empty; the Checkout Overview renders 
 | **User(s)** | standard_user |
 | **Component** | /inventory-long.html › Checkout: Overview |
 | **Test case** | 7 Edge Cases › Verify the hidden page /inventory-long.html (not linked anywhere, found in the app code) |
+| **Test step** | [7 Edge Cases › row 40](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r40) – Continue to the Checkout Overview. |
 | **Status** | Open |
 
 **Preconditions**
@@ -269,6 +274,7 @@ The Overview page is **completely blank**.
 | **User(s)** | problem_user |
 | **Component** | Products page › Add to cart |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 8](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r8) – Click on the "Add to cart" button of every product. |
 | **Status** | Open |
 
 **Preconditions**
@@ -302,6 +308,7 @@ Half of the catalogue cannot be bought.
 | **User(s)** | problem_user |
 | **Component** | Products page › Remove |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 9](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r9) – Click on the "Remove" button of the added products. |
 | **Status** | Open |
 
 **Preconditions**
@@ -335,6 +342,7 @@ Products cannot be removed from the Products page.
 | **User(s)** | problem_user |
 | **Component** | Products page › Product links / Product details |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 10](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r10) – Click on the name of every product one by one. |
 | **Status** | Open |
 
 **Preconditions**
@@ -368,6 +376,7 @@ Users see and may buy the wrong product; one link leads to an error page.
 | **User(s)** | problem_user |
 | **Component** | Product details page |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 11](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r11) – On the details pages click on "Add to cart", then on "Remove". |
 | **Status** | Open |
 
 **Preconditions**
@@ -401,6 +410,7 @@ Cart state becomes inconsistent; a non-existent product ends up in the cart.
 | **User(s)** | problem_user |
 | **Component** | Checkout: Your Information |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 12](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r12) – Go to checkout and type "John", "Tester", "1051" in the fields. |
 | **Status** | Open |
 
 **Preconditions**
@@ -440,6 +450,7 @@ Video: [`../evidence/cannot_type.mp4`](../evidence/cannot_type.mp4)
 | **User(s)** | problem_user |
 | **Component** | Checkout: Overview |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 16](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r16) – With Backpack and Bike Light in the cart open checkout-step-two.html directly. |
 | **Status** | Open |
 
 **Preconditions**
@@ -476,6 +487,7 @@ Verified with the same cart for standard_user, error_user, visual_user and perfo
 | **User(s)** | problem_user |
 | **Component** | Products page › Image links |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 18](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r18) – Click on the product IMAGES (not the names) one by one. |
 | **Status** | Open |
 
 **Preconditions**
@@ -507,6 +519,7 @@ Every way into the details page is broken for this user.
 | **User(s)** | error_user |
 | **Component** | Products page › Add to cart |
 | **Test case** | 6 Special Users › Verify the application with error_user |
+| **Test step** | [6 Special Users › row 39](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r39) – Click on the "Add to cart" button of every product. |
 | **Status** | Open |
 
 **Preconditions**
@@ -543,6 +556,7 @@ Half of the catalogue cannot be bought.
 | **User(s)** | error_user |
 | **Component** | Products page › Remove |
 | **Test case** | 6 Special Users › Verify the application with error_user |
+| **Test step** | [6 Special Users › row 40](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r40) – Click on the "Remove" button of the added products. |
 | **Status** | Open |
 
 **Preconditions**
@@ -578,6 +592,7 @@ Products cannot be removed.
 | **User(s)** | error_user |
 | **Component** | Product details page |
 | **Test case** | 6 Special Users › Verify the application with error_user |
+| **Test step** | [6 Special Users › row 42](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r42) – On the details pages click on "Add to cart", then on "Remove". |
 | **Status** | Open |
 
 **Preconditions**
@@ -614,6 +629,7 @@ Same defect as BUG-22/24 on a second screen.
 | **User(s)** | error_user |
 | **Component** | Checkout: Your Information |
 | **Test case** | 6 Special Users › Verify the application with error_user |
+| **Test step** | [6 Special Users › row 43](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r43) – Go to checkout and type "John", "Tester", "1051" in the fields. |
 | **Status** | Open |
 
 **Preconditions**
@@ -650,6 +666,7 @@ Required customer data cannot be entered.
 | **User(s)** | error_user |
 | **Component** | Checkout: Your Information › Validation |
 | **Test case** | 6 Special Users › Verify the application with error_user |
+| **Test step** | [6 Special Users › row 44](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r44) – Click on the "Continue" button with an empty Last Name. |
 | **Status** | Open |
 
 **Preconditions**
@@ -681,6 +698,7 @@ An order can be created with incomplete customer data.
 | **User(s)** | standard_user, visual_user, performance_glitch_user |
 | **Component** | Cart / Checkout |
 | **Test case** | 7 Edge Cases › Verify checkout edge cases |
+| **Test step** | [7 Edge Cases › row 21](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r21) – With an empty cart click on "Checkout" and complete the order. |
 | **Status** | Open |
 
 **Preconditions**
@@ -715,6 +733,7 @@ Empty orders reach the order system.
 | **User(s)** | all 5 users |
 | **Component** | Checkout flow |
 | **Test case** | 7 Edge Cases › Verify direct URL access to the checkout steps |
+| **Test step** | [7 Edge Cases › row 28](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r28) – With products in the cart open checkout-step-two.html directly, without entering customer data. |
 | **Status** | Open |
 
 **Preconditions**
@@ -751,6 +770,7 @@ The PDF receipt of such an order has no "Ship to" section (BUG-53).
 | **User(s)** | standard_user |
 | **Component** | /inventory-long.html › Cart |
 | **Test case** | 7 Edge Cases › Verify the hidden page /inventory-long.html (not linked anywhere, found in the app code) |
+| **Test step** | [7 Edge Cases › row 39](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r39) – Add size variants to the cart and open the cart. |
 | **Status** | Open |
 
 **Preconditions**
@@ -785,6 +805,7 @@ Products disappear from the cart.
 | **User(s)** | standard_user |
 | **Component** | Side menu › Reset App State / Products page |
 | **Test case** | 5 Logout › Verify Reset App State |
+| **Test step** | [5 Logout › row 11](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s7-r11) – Check the "Sauce Labs Backpack" button. |
 | **Status** | Open |
 
 **Preconditions**
@@ -820,6 +841,7 @@ The user sees a product as "in the cart" although the cart is empty, which leads
 | **User(s)** | problem_user |
 | **Component** | Products page › Sort dropdown |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 7](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r7) – Select each sort option: "Name (Z to A)", "Price (low to high)", "Price (high to low)". |
 | **Status** | Open |
 
 **Preconditions**
@@ -853,6 +875,7 @@ Users cannot sort the catalogue.
 | **User(s)** | problem_user |
 | **Component** | Side menu › About |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 15](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r15) – Check the "About" menu item. |
 | **Status** | Open |
 
 **Preconditions**
@@ -885,6 +908,7 @@ Broken navigation to the company site.
 | **User(s)** | problem_user |
 | **Component** | Checkout: Complete |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 17](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r17) – Click on "Finish" and check the cart. |
 | **Status** | Open |
 
 **Preconditions**
@@ -917,6 +941,7 @@ The same products can be ordered again by mistake.
 | **User(s)** | problem_user |
 | **Component** | /inventory-long.html |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 19](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r19) – Open the hidden page /inventory-long.html. |
 | **Status** | Open |
 
 **Preconditions**
@@ -949,6 +974,7 @@ The defects are not limited to the main Products page.
 | **User(s)** | performance_glitch_user |
 | **Component** | Login |
 | **Test case** | 6 Special Users › Verify the application with performance_glitch_user |
+| **Test step** | [6 Special Users › row 22](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r22) – Log in as "performance_glitch_user". |
 | **Status** | Open |
 
 **Preconditions**
@@ -980,6 +1006,7 @@ Users may think the login failed and click again.
 | **User(s)** | performance_glitch_user |
 | **Component** | Product details › Back to products |
 | **Test case** | 6 Special Users › Verify the application with performance_glitch_user |
+| **Test step** | [6 Special Users › row 25](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r25) – Open a product, then click on "Back to products". |
 | **Status** | Open |
 
 **Preconditions**
@@ -1012,6 +1039,7 @@ Slow navigation on the most used route.
 | **User(s)** | performance_glitch_user |
 | **Component** | Cart › Continue Shopping |
 | **Test case** | 6 Special Users › Verify the application with performance_glitch_user |
+| **Test step** | [6 Special Users › row 26](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r26) – Open the cart and click on "Continue Shopping". |
 | **Status** | Open |
 
 **Preconditions**
@@ -1044,6 +1072,7 @@ Slow navigation.
 | **User(s)** | performance_glitch_user |
 | **Component** | Checkout: Complete › Back Home |
 | **Test case** | 6 Special Users › Verify the application with performance_glitch_user |
+| **Test step** | [6 Special Users › row 28](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r28) – Click on the "Back Home" button. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1076,6 +1105,7 @@ Slow navigation.
 | **User(s)** | performance_glitch_user |
 | **Component** | Side menu › All Items / Checkout: Overview › Cancel |
 | **Test case** | 6 Special Users › Verify the application with performance_glitch_user |
+| **Test step** | [6 Special Users › row 29](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r29) – Click on "All Items" in the menu and on "Cancel" on the Overview page. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1108,6 +1138,7 @@ Every route to the Products page is slow (root cause: the Products page itself).
 | **User(s)** | error_user |
 | **Component** | Products page › Sort dropdown |
 | **Test case** | 6 Special Users › Verify the application with error_user |
+| **Test step** | [6 Special Users › row 38](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r38) – Select each of the 4 sort options. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1139,6 +1170,7 @@ Sorting is unusable; the alert blocks the page.
 | **User(s)** | error_user |
 | **Component** | Product details page |
 | **Test case** | 6 Special Users › Verify the application with error_user |
+| **Test step** | [6 Special Users › row 46](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r46) – Check the product descriptions on the details pages. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1173,6 +1205,7 @@ Users cannot read the product information.
 | **User(s)** | error_user |
 | **Component** | Checkout: Complete |
 | **Test case** | 6 Special Users › Verify the application with error_user |
+| **Test step** | [6 Special Users › row 47](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r47) – Open the Complete page (directly, because Finish does not work) and compare it with standard_user. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1208,6 +1241,7 @@ Found with the automatic baseline comparison.
 | **User(s)** | error_user |
 | **Component** | /inventory-long.html |
 | **Test case** | 6 Special Users › Verify the application with error_user |
+| **Test step** | [6 Special Users › row 49](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r49) – Open the hidden page /inventory-long.html. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1243,6 +1277,7 @@ The defects affect every product list.
 | **User(s)** | visual_user |
 | **Component** | Products page › Prices |
 | **Test case** | 6 Special Users › Verify the application with visual_user |
+| **Test step** | [6 Special Users › row 55](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r55) – Check the product prices, reload the page and change the sorting. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1279,6 +1314,7 @@ Screenshot: [`../evidence/visual_user-products-page.jpg`](../evidence/visual_use
 | **User(s)** | visual_user |
 | **Component** | Products page › Sort by price |
 | **Test case** | 6 Special Users › Verify the application with visual_user |
+| **Test step** | [6 Special Users › row 57](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r57) – Select "Price (low to high)" and check the displayed prices. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1311,6 +1347,7 @@ Users cannot trust the sorting.
 | **User(s)** | visual_user |
 | **Component** | Products page vs. Cart |
 | **Test case** | 6 Special Users › Verify the application with visual_user |
+| **Test step** | [6 Special Users › row 59](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r59) – Open the cart and compare the prices with the Products page. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1343,6 +1380,7 @@ Price mismatch between pages – customers may feel deceived.
 | **User(s)** | visual_user |
 | **Component** | Cart › Checkout button |
 | **Test case** | 6 Special Users › Verify the application with visual_user |
+| **Test step** | [6 Special Users › row 65](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r65) – Check the position of the "Checkout" button on the Cart page. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1379,6 +1417,7 @@ Found with the automatic baseline comparison.
 | **User(s)** | all 5 users |
 | **Component** | Product details page |
 | **Test case** | 7 Edge Cases › Verify a non-existent product |
+| **Test step** | [7 Edge Cases › row 18](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r18) – Open https://www.saucedemo.com/inventory-item.html?id=99 |
 | **Status** | Open |
 
 **Preconditions**
@@ -1410,6 +1449,7 @@ Leads directly to BUG-45.
 | **User(s)** | standard_user, visual_user, performance_glitch_user |
 | **Component** | Checkout: Your Information › Validation |
 | **Test case** | 7 Edge Cases › Verify checkout edge cases |
+| **Test step** | [7 Edge Cases › row 23](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r23) – Enter only spaces in First Name, Last Name and Zip/Postal Code, then click on "Continue". |
 | **Status** | Open |
 
 **Preconditions**
@@ -1444,6 +1484,7 @@ Orders without real customer data.
 | **User(s)** | error_user (app-level route) |
 | **Component** | Checkout: Complete |
 | **Test case** | 7 Edge Cases › Verify direct URL access to the checkout steps |
+| **Test step** | [7 Edge Cases › row 29](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r29) – Open checkout-complete.html directly. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1475,6 +1516,7 @@ Misleading confirmation.
 | **User(s)** | standard_user |
 | **Component** | /inventory-long.html › Product links |
 | **Test case** | 7 Edge Cases › Verify the hidden page /inventory-long.html (not linked anywhere, found in the app code) |
+| **Test step** | [7 Edge Cases › row 38](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r38) – Click on the name of a size variant, e.g. "Sauce Labs Fleece Jacket (M)". |
 | **Status** | Open |
 
 **Preconditions**
@@ -1507,6 +1549,7 @@ Variants have no details page.
 | **User(s)** | logged out and standard_user |
 | **Component** | Routing / error handling |
 | **Test case** | 7 Edge Cases › Verify navigation, session and keyboard handling |
+| **Test step** | [7 Edge Cases › row 43](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r43) – Open an unknown URL, e.g. https://www.saucedemo.com/valami-nem-letezo-oldal |
 | **Status** | Open |
 
 **Preconditions**
@@ -1538,6 +1581,7 @@ Users are stuck and must edit the URL manually.
 | **User(s)** | standard_user (app-level) |
 | **Component** | Session handling |
 | **Test case** | 7 Edge Cases › Verify navigation, session and keyboard handling |
+| **Test step** | [7 Edge Cases › row 46](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r46) – Check the expiry of the session cookie while using the site. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1570,6 +1614,7 @@ Active users lose their session during checkout.
 | **User(s)** | standard_user (app-level) |
 | **Component** | Session handling / Cart storage |
 | **Test case** | 7 Edge Cases › Verify navigation, session and keyboard handling |
+| **Test step** | [7 Edge Cases › row 48](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r48) – After the session expired, check the cart. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1604,6 +1649,7 @@ Data leak between users.
 | **User(s)** | problem_user |
 | **Component** | Products page |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 6](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r6) – Check the product images. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1638,6 +1684,7 @@ Users cannot recognise the products visually.
 | **User(s)** | problem_user |
 | **Component** | Products page (UI) |
 | **Test case** | 6 Special Users › Verify the application with problem_user |
+| **Test step** | [6 Special Users › row 14](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r14) – Compare every page with the standard_user baseline (positions, sizes, colours, texts, images). |
 | **Status** | Open |
 
 **Preconditions**
@@ -1673,6 +1720,7 @@ Found with the automatic baseline comparison (element positions and sizes vs. st
 | **User(s)** | visual_user |
 | **Component** | Products page › Price format |
 | **Test case** | 6 Special Users › Verify the application with visual_user |
+| **Test step** | [6 Special Users › row 56](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r56) – Check the price format. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1704,6 +1752,7 @@ Unprofessional price display.
 | **User(s)** | visual_user |
 | **Component** | Products page › Images |
 | **Test case** | 6 Special Users › Verify the application with visual_user |
+| **Test step** | [6 Special Users › row 60](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r60) – Check the product images. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1738,6 +1787,7 @@ Screenshot: [`../evidence/visual_user-products-page.jpg`](../evidence/visual_use
 | **User(s)** | visual_user |
 | **Component** | Header › Cart icon |
 | **Test case** | 6 Special Users › Verify the application with visual_user |
+| **Test step** | [6 Special Users › row 61](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r61) – Check the position of the cart icon. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1773,6 +1823,7 @@ Screenshot: [`../evidence/visual_user-products-page.jpg`](../evidence/visual_use
 | **User(s)** | visual_user |
 | **Component** | Products page › Product names |
 | **Test case** | 6 Special Users › Verify the application with visual_user |
+| **Test step** | [6 Special Users › row 62](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r62) – Check the alignment of the product names. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1804,6 +1855,7 @@ Inconsistent layout.
 | **User(s)** | visual_user |
 | **Component** | Products page › Add to cart button |
 | **Test case** | 6 Special Users › Verify the application with visual_user |
+| **Test step** | [6 Special Users › row 63](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r63) – Check the alignment of the "Add to cart" buttons. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1836,6 +1888,7 @@ Broken layout.
 | **User(s)** | visual_user |
 | **Component** | /inventory-long.html |
 | **Test case** | 6 Special Users › Verify the application with visual_user |
+| **Test step** | [6 Special Users › row 68](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s8-r68) – Open the hidden page /inventory-long.html. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1867,6 +1920,7 @@ Visual defects on every list.
 | **User(s)** | standard_user |
 | **Component** | Footer |
 | **Test case** | 7 Edge Cases › Verify the links and basic accessibility |
+| **Test step** | [7 Edge Cases › row 14](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r14) – Check the "Terms of Service \| Privacy Policy" text in the footer. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1898,6 +1952,7 @@ Legal information is not reachable.
 | **User(s)** | all 5 users |
 | **Component** | All pages (accessibility) |
 | **Test case** | 7 Edge Cases › Verify the links and basic accessibility |
+| **Test step** | [7 Edge Cases › row 16](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r16) – Check the page headings. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1929,6 +1984,7 @@ Screen reader users cannot navigate by headings (WCAG 1.3.1, 2.4.6).
 | **User(s)** | standard_user |
 | **Component** | Checkout: Overview |
 | **Test case** | 7 Edge Cases › Verify checkout edge cases |
+| **Test step** | [7 Edge Cases › row 22](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r22) – Check the totals of the empty order. |
 | **Status** | Open |
 
 **Preconditions**
@@ -1960,6 +2016,7 @@ Cosmetic.
 | **User(s)** | standard_user |
 | **Component** | Checkout: Your Information › Validation |
 | **Test case** | 7 Edge Cases › Verify checkout edge cases |
+| **Test step** | [7 Edge Cases › row 24](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r24) – Enter 300 characters in the names and 100 digits in the Zip/Postal Code, then click on "Continue". |
 | **Status** | Open |
 
 **Preconditions**
@@ -1993,6 +2050,7 @@ Risk of broken layouts and bad data downstream.
 | **User(s)** | standard_user, visual_user, performance_glitch_user |
 | **Component** | Generate PDF order |
 | **Test case** | 7 Edge Cases › Verify the "Generate PDF order" button |
+| **Test step** | [7 Edge Cases › row 32](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r32) – Compare the file name with the order date in the PDF. |
 | **Status** | Open |
 
 **Preconditions**
@@ -2026,6 +2084,7 @@ Confusing when receipts are filed.
 | **User(s)** | standard_user |
 | **Component** | Generate PDF order |
 | **Test case** | 7 Edge Cases › Verify the "Generate PDF order" button |
+| **Test step** | [7 Edge Cases › row 33](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r33) – Generate the PDF for an order placed via the direct URL (no customer data). |
 | **Status** | Open |
 
 **Preconditions**
@@ -2060,6 +2119,7 @@ Consequence of BUG-50.
 | **User(s)** | standard_user |
 | **Component** | Generate PDF order |
 | **Test case** | 7 Edge Cases › Verify the "Generate PDF order" button |
+| **Test step** | [7 Edge Cases › row 34](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r34) – Generate the PDF for an empty order. |
 | **Status** | Open |
 
 **Preconditions**
@@ -2091,6 +2151,7 @@ Consequence of BUG-46.
 | **User(s)** | standard_user |
 | **Component** | /inventory-long.html |
 | **Test case** | 7 Edge Cases › Verify the hidden page /inventory-long.html (not linked anywhere, found in the app code) |
+| **Test step** | [7 Edge Cases › row 37](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r37) – Check the product names. |
 | **Status** | Open |
 
 **Preconditions**
@@ -2123,6 +2184,7 @@ Duplicate catalogue entry.
 | **User(s)** | standard_user |
 | **Component** | /inventory-long.html › Navigation |
 | **Test case** | 7 Edge Cases › Verify the hidden page /inventory-long.html (not linked anywhere, found in the app code) |
+| **Test step** | [7 Edge Cases › row 41](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r41) – Open a product and click on "Back to products". |
 | **Status** | Open |
 
 **Preconditions**
@@ -2156,6 +2218,7 @@ The user loses their place.
 | **User(s)** | standard_user |
 | **Component** | Products page (keyboard) |
 | **Test case** | 7 Edge Cases › Verify navigation, session and keyboard handling |
+| **Test step** | [7 Edge Cases › row 51](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r51) – Use Tab to reach "Add to cart" and press Enter. |
 | **Status** | Open |
 
 **Preconditions**
@@ -2189,6 +2252,7 @@ Poor keyboard usability (WCAG 2.4.3 Focus Order).
 | **User(s)** | login page (before login) |
 | **Component** | Login (keyboard) |
 | **Test case** | 7 Edge Cases › Verify navigation, session and keyboard handling |
+| **Test step** | [7 Edge Cases › row 52](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s9-r52) – Tab through the login form. |
 | **Status** | Open |
 
 **Preconditions**

@@ -6,7 +6,8 @@
 | **Test round** | Round 1 · 2026-11-28 |
 | **Test type** | Manual functional, exploratory and UI testing |
 | **Environment** | Chromium 156 (64-bit), Windows, desktop viewport (1280×900 for the UI comparison) |
-| **Test basis** | 9 test suites, 185 test steps → [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) |
+| **Test basis** | 9 test suites, 185 test steps → [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) · [online](https://patrik-qa-dev.github.io/saucedemo-manual-testing/) |
+| **Automated tests** | The same 185 steps automated 1:1 with Playwright and Cypress → [saucedemo-automation-testing](https://github.com/patrik-qa-dev/saucedemo-automation-testing) · live reports: [Playwright](https://patrik-qa-dev.github.io/saucedemo-automation-testing/playwright/), [Cypress](https://patrik-qa-dev.github.io/saucedemo-automation-testing/cypress/) |
 
 ## 1. Result at a glance
 
@@ -34,7 +35,7 @@
 - Session handling, page reload, basic keyboard and accessibility checks, console errors
 - **All 5 demo users**: `standard_user`, `problem_user`, `error_user`, `visual_user`, `performance_glitch_user` (+ `locked_out_user` for login)
 
-**Out of scope for this round:** mobile view, Firefox and Safari, measuring the login time of every user. These are covered by the automated suite.
+**Out of scope for this round:** mobile view, Firefox and Safari, and measuring the login time of every user.
 
 Full matrix: tab **Coverage** in the test case workbook (5 users × 18 areas).
 
@@ -74,12 +75,12 @@ Detailed reports with steps to reproduce: [`bugs/BUG-REPORTS.md`](bugs/BUG-REPOR
 - **Checkout integrity:** server-side validation is needed for the cart content, the customer data and the order steps. Today the client trusts whatever is in local storage and in the URL.
 - **Session and data separation:** bind the cart to the user and clear it on logout and session expiry. Consider a sliding session instead of a fixed 10-minute session.
 - **Error handling:** add a 404 page and error boundaries, so an unknown URL or a missing product does not render a blank page.
-- **Regression safety:** cover the flows above with automated E2E tests and visual regression tests that run on every change. This is done in the automation repositories (Playwright and Cypress).
+- **Regression safety:** cover the flows above with automated E2E tests and visual regression tests that run on every change. This is done in the [automation repository](https://github.com/patrik-qa-dev/saucedemo-automation-testing) (Playwright and Cypress).
 
 ## 7. Deliverables
 
 | File | Content |
 |---|---|
 | [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) | Summary, 9 suites (185 steps), Bugs (64), Coverage matrix |
-| [`bugs/BUG-REPORTS.md`](bugs/BUG-REPORTS.md) | All bugs, detailed reports for Critical and High |
+| [`bugs/BUG-REPORTS.md`](bugs/BUG-REPORTS.md) | 64 detailed bug reports, sorted by severity, each with a link to its test step |
 | [`evidence/`](evidence/) | Screenshots, a sample PDF receipt and a screen recording of the `problem_user` checkout bug |

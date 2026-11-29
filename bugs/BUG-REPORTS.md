@@ -1,6 +1,6 @@
 # Bug Reports – Sauce Demo
 
-**65 bugs** found in manual test round 1 — 🔴 Critical 5 · 🟠 High 15 · 🟡 Medium 25 · 🟢 Low 20
+**64 bugs** found in manual test round 1 — 🔴 Critical 5 · 🟠 High 15 · 🟡 Medium 25 · 🟢 Low 19
 
 ## Test environment (applies to every report)
 
@@ -23,10 +23,10 @@
 | ID | Severity | User(s) | Title |
 |---|---|---|---|
 | [BUG-09](#bug-09) | 🔴 Critical | problem_user | problem_user: checkout is blocked – "Last Name is required" although it was filled in |
-| [BUG-28](#bug-28) | 🔴 Critical | error_user | error_user: "Finish" does nothing – the order cannot be completed |
-| [BUG-42](#bug-42) | 🔴 Critical | error_user → visual_user | The cart is not cleared on logout – the next user inherits the previous user's cart |
-| [BUG-46](#bug-46) | 🔴 Critical | standard_user (the item can also be added with visual_user and performance_glitch_user) | Adding the non-existent product crashes the checkout (blank Overview page) |
-| [BUG-59](#bug-59) | 🔴 Critical | standard_user | /inventory-long.html: size variants in the cart crash the checkout (blank Overview) |
+| [BUG-27](#bug-27) | 🔴 Critical | error_user | error_user: "Finish" does nothing – the order cannot be completed |
+| [BUG-41](#bug-41) | 🔴 Critical | error_user → visual_user | The cart is not cleared on logout – the next user inherits the previous user's cart |
+| [BUG-45](#bug-45) | 🔴 Critical | standard_user (the item can also be added with visual_user and performance_glitch_user) | Adding the non-existent product crashes the checkout (blank Overview page) |
+| [BUG-58](#bug-58) | 🔴 Critical | standard_user | /inventory-long.html: size variants in the cart crash the checkout (blank Overview) |
 | [BUG-04](#bug-04) | 🟠 High | problem_user | problem_user: 3 of 6 "Add to cart" buttons do not react |
 | [BUG-05](#bug-05) | 🟠 High | problem_user | problem_user: "Remove" buttons on the Products page do nothing |
 | [BUG-06](#bug-06) | 🟠 High | problem_user | problem_user: every product name opens the details page of a different product |
@@ -34,14 +34,14 @@
 | [BUG-08](#bug-08) | 🟠 High | problem_user | problem_user: Last Name input is written into First Name – only the last typed character remains |
 | [BUG-12](#bug-12) | 🟠 High | problem_user | problem_user: every amount on the Checkout Overview is doubled |
 | [BUG-14](#bug-14) | 🟠 High | problem_user | problem_user: product images open the details page of a different product |
-| [BUG-23](#bug-23) | 🟠 High | error_user | error_user: 3 of 6 "Add to cart" buttons throw an error |
-| [BUG-24](#bug-24) | 🟠 High | error_user | error_user: "Remove" throws an error and nothing is removed |
-| [BUG-25](#bug-25) | 🟠 High | error_user | error_user: Add/Remove on the product details pages throw errors |
-| [BUG-26](#bug-26) | 🟠 High | error_user | error_user: nothing can be typed into the Last Name field |
-| [BUG-27](#bug-27) | 🟠 High | error_user | error_user: Last Name validation is skipped – Continue works with an empty Last Name |
-| [BUG-47](#bug-47) | 🟠 High | standard_user, visual_user, performance_glitch_user | An empty cart can be ordered |
-| [BUG-51](#bug-51) | 🟠 High | all 5 users | The "Your Information" step can be skipped – orders without customer data via direct URL |
-| [BUG-58](#bug-58) | 🟠 High | standard_user | /inventory-long.html: added size variants are not shown in the cart |
+| [BUG-22](#bug-22) | 🟠 High | error_user | error_user: 3 of 6 "Add to cart" buttons throw an error |
+| [BUG-23](#bug-23) | 🟠 High | error_user | error_user: "Remove" throws an error and nothing is removed |
+| [BUG-24](#bug-24) | 🟠 High | error_user | error_user: Add/Remove on the product details pages throw errors |
+| [BUG-25](#bug-25) | 🟠 High | error_user | error_user: nothing can be typed into the Last Name field |
+| [BUG-26](#bug-26) | 🟠 High | error_user | error_user: Last Name validation is skipped – Continue works with an empty Last Name |
+| [BUG-46](#bug-46) | 🟠 High | standard_user, visual_user, performance_glitch_user | An empty cart can be ordered |
+| [BUG-50](#bug-50) | 🟠 High | all 5 users | The "Your Information" step can be skipped – orders without customer data via direct URL |
+| [BUG-57](#bug-57) | 🟠 High | standard_user | /inventory-long.html: added size variants are not shown in the cart |
 | [BUG-01](#bug-01) | 🟡 Medium | standard_user | "Reset App State" empties the cart but the product buttons keep showing "Remove" |
 | [BUG-03](#bug-03) | 🟡 Medium | problem_user | problem_user: sorting does not work – the dropdown jumps back to "Name (A to Z)" |
 | [BUG-11](#bug-11) | 🟡 Medium | problem_user | problem_user: the "About" menu item points to a 404 page |
@@ -52,41 +52,40 @@
 | [BUG-18](#bug-18) | 🟡 Medium | performance_glitch_user | performance_glitch_user: "Continue Shopping" takes ~5 seconds |
 | [BUG-19](#bug-19) | 🟡 Medium | performance_glitch_user | performance_glitch_user: "Back Home" after the order takes ~5 seconds |
 | [BUG-20](#bug-20) | 🟡 Medium | performance_glitch_user | performance_glitch_user: "All Items" and "Cancel" on the Overview take ~5 seconds |
-| [BUG-22](#bug-22) | 🟡 Medium | error_user | error_user: every sort option shows the alert "Sorting is broken!" |
-| [BUG-29](#bug-29) | 🟡 Medium | error_user | error_user: product descriptions are missing on the details pages |
-| [BUG-30](#bug-30) | 🟡 Medium | error_user | error_user: "Generate PDF order" button missing and "Back Home" misplaced on the Complete page |
-| [BUG-31](#bug-31) | 🟡 Medium | error_user | error_user: the hidden page /inventory-long.html has the same defects |
-| [BUG-32](#bug-32) | 🟡 Medium | visual_user | visual_user: product prices are wrong and change on every render |
-| [BUG-34](#bug-34) | 🟡 Medium | visual_user | visual_user: sorting by price looks wrong because the displayed prices differ from the real ones |
-| [BUG-35](#bug-35) | 🟡 Medium | visual_user | visual_user: prices on the Products page differ from the prices in the cart |
-| [BUG-40](#bug-40) | 🟡 Medium | visual_user | visual_user: the "Checkout" button on the Cart page is moved into the header |
-| [BUG-45](#bug-45) | 🟡 Medium | all 5 users | A non-existent product id shows an "ITEM NOT FOUND" page with an active "Add to cart" button |
-| [BUG-49](#bug-49) | 🟡 Medium | standard_user, visual_user, performance_glitch_user | Checkout accepts customer data that consists only of spaces |
-| [BUG-52](#bug-52) | 🟡 Medium | error_user (app-level route) | The order confirmation page can be opened without an order |
-| [BUG-57](#bug-57) | 🟡 Medium | standard_user | /inventory-long.html: size variants open "ITEM NOT FOUND" |
-| [BUG-61](#bug-61) | 🟡 Medium | logged out and standard_user | Unknown URLs show a completely blank page instead of a 404 page |
-| [BUG-62](#bug-62) | 🟡 Medium | standard_user (app-level) | The session always expires 10 minutes after login, even while the user is active |
-| [BUG-63](#bug-63) | 🟡 Medium | standard_user (app-level) | The cart is not cleared when the session expires |
+| [BUG-21](#bug-21) | 🟡 Medium | error_user | error_user: every sort option shows the alert "Sorting is broken!" |
+| [BUG-28](#bug-28) | 🟡 Medium | error_user | error_user: product descriptions are missing on the details pages |
+| [BUG-29](#bug-29) | 🟡 Medium | error_user | error_user: "Generate PDF order" button missing and "Back Home" misplaced on the Complete page |
+| [BUG-30](#bug-30) | 🟡 Medium | error_user | error_user: the hidden page /inventory-long.html has the same defects |
+| [BUG-31](#bug-31) | 🟡 Medium | visual_user | visual_user: product prices are wrong and change on every render |
+| [BUG-33](#bug-33) | 🟡 Medium | visual_user | visual_user: sorting by price looks wrong because the displayed prices differ from the real ones |
+| [BUG-34](#bug-34) | 🟡 Medium | visual_user | visual_user: prices on the Products page differ from the prices in the cart |
+| [BUG-39](#bug-39) | 🟡 Medium | visual_user | visual_user: the "Checkout" button on the Cart page is moved into the header |
+| [BUG-44](#bug-44) | 🟡 Medium | all 5 users | A non-existent product id shows an "ITEM NOT FOUND" page with an active "Add to cart" button |
+| [BUG-48](#bug-48) | 🟡 Medium | standard_user, visual_user, performance_glitch_user | Checkout accepts customer data that consists only of spaces |
+| [BUG-51](#bug-51) | 🟡 Medium | error_user (app-level route) | The order confirmation page can be opened without an order |
+| [BUG-56](#bug-56) | 🟡 Medium | standard_user | /inventory-long.html: size variants open "ITEM NOT FOUND" |
+| [BUG-60](#bug-60) | 🟡 Medium | logged out and standard_user | Unknown URLs show a completely blank page instead of a 404 page |
+| [BUG-61](#bug-61) | 🟡 Medium | standard_user (app-level) | The session always expires 10 minutes after login, even while the user is active |
+| [BUG-62](#bug-62) | 🟡 Medium | standard_user (app-level) | The cart is not cleared when the session expires |
 | [BUG-02](#bug-02) | 🟢 Low | problem_user | problem_user: every product shows the same broken image |
 | [BUG-10](#bug-10) | 🟢 Low | problem_user | problem_user: broken product images are displayed stretched |
-| [BUG-21](#bug-21) | 🟢 Low | performance_glitch_user | performance_glitch_user: Dynamic Catalog › Spinner loads ~1 s slower |
-| [BUG-33](#bug-33) | 🟢 Low | visual_user | visual_user: some prices are shown with only one decimal |
-| [BUG-36](#bug-36) | 🟢 Low | visual_user | visual_user: Sauce Labs Backpack shows a wrong image |
-| [BUG-37](#bug-37) | 🟢 Low | visual_user | visual_user: the cart icon is misplaced on every page |
-| [BUG-38](#bug-38) | 🟢 Low | visual_user | visual_user: two product names are right-aligned |
-| [BUG-39](#bug-39) | 🟢 Low | visual_user | visual_user: the "Add to cart" button of the 6th product sticks out of its card |
-| [BUG-41](#bug-41) | 🟢 Low | visual_user | visual_user: the hidden page /inventory-long.html has the same visual defects |
-| [BUG-43](#bug-43) | 🟢 Low | standard_user | Footer: "Terms of Service" and "Privacy Policy" are not links |
-| [BUG-44](#bug-44) | 🟢 Low | all 5 users | Accessibility: the pages have no <h1> heading |
-| [BUG-48](#bug-48) | 🟢 Low | standard_user | Inconsistent total format on an empty order ("$0" vs "$0.00") |
-| [BUG-50](#bug-50) | 🟢 Low | standard_user | Checkout fields have no length limit |
-| [BUG-53](#bug-53) | 🟢 Low | standard_user, visual_user, performance_glitch_user | PDF receipt: the file name uses UTC, the receipt shows local time |
-| [BUG-54](#bug-54) | 🟢 Low | standard_user | PDF receipt of an order placed via the direct URL has no "Ship to" section |
-| [BUG-55](#bug-55) | 🟢 Low | standard_user | A PDF receipt is generated for an empty order |
-| [BUG-56](#bug-56) | 🟢 Low | standard_user | /inventory-long.html: "Test.allTheThings() T-Shirt (Red) (L)" is listed twice |
-| [BUG-60](#bug-60) | 🟢 Low | standard_user | /inventory-long.html: "Back to products" returns to the normal list |
-| [BUG-64](#bug-64) | 🟢 Low | standard_user | Accessibility: keyboard focus is lost after pressing "Add to cart" |
-| [BUG-65](#bug-65) | 🟢 Low | login page (before login) | Accessibility: no visible focus indicator on the login fields |
+| [BUG-32](#bug-32) | 🟢 Low | visual_user | visual_user: some prices are shown with only one decimal |
+| [BUG-35](#bug-35) | 🟢 Low | visual_user | visual_user: Sauce Labs Backpack shows a wrong image |
+| [BUG-36](#bug-36) | 🟢 Low | visual_user | visual_user: the cart icon is misplaced on every page |
+| [BUG-37](#bug-37) | 🟢 Low | visual_user | visual_user: two product names are right-aligned |
+| [BUG-38](#bug-38) | 🟢 Low | visual_user | visual_user: the "Add to cart" button of the 6th product sticks out of its card |
+| [BUG-40](#bug-40) | 🟢 Low | visual_user | visual_user: the hidden page /inventory-long.html has the same visual defects |
+| [BUG-42](#bug-42) | 🟢 Low | standard_user | Footer: "Terms of Service" and "Privacy Policy" are not links |
+| [BUG-43](#bug-43) | 🟢 Low | all 5 users | Accessibility: the pages have no <h1> heading |
+| [BUG-47](#bug-47) | 🟢 Low | standard_user | Inconsistent total format on an empty order ("$0" vs "$0.00") |
+| [BUG-49](#bug-49) | 🟢 Low | standard_user | Checkout fields have no length limit |
+| [BUG-52](#bug-52) | 🟢 Low | standard_user, visual_user, performance_glitch_user | PDF receipt: the file name uses UTC, the receipt shows local time |
+| [BUG-53](#bug-53) | 🟢 Low | standard_user | PDF receipt of an order placed via the direct URL has no "Ship to" section |
+| [BUG-54](#bug-54) | 🟢 Low | standard_user | A PDF receipt is generated for an empty order |
+| [BUG-55](#bug-55) | 🟢 Low | standard_user | /inventory-long.html: "Test.allTheThings() T-Shirt (Red) (L)" is listed twice |
+| [BUG-59](#bug-59) | 🟢 Low | standard_user | /inventory-long.html: "Back to products" returns to the normal list |
+| [BUG-63](#bug-63) | 🟢 Low | standard_user | Accessibility: keyboard focus is lost after pressing "Add to cart" |
+| [BUG-64](#bug-64) | 🟢 Low | login page (before login) | Accessibility: no visible focus indicator on the login fields |
 
 ## Reports
 
@@ -124,8 +123,8 @@ Video: [`../evidence/cannot_type.mp4`](../evidence/cannot_type.mp4)
 
 ---
 
-<a id="bug-28"></a>
-### BUG-28 – error_user: "Finish" does nothing – the order cannot be completed
+<a id="bug-27"></a>
+### BUG-27 – error_user: "Finish" does nothing – the order cannot be completed
 
 | | |
 |---|---|
@@ -137,7 +136,7 @@ Video: [`../evidence/cannot_type.mp4`](../evidence/cannot_type.mp4)
 | **Status** | Open |
 
 **Preconditions**
-- Follow BUG-27 (the Overview page is open).
+- Follow BUG-26 (the Overview page is open).
 
 **Steps to reproduce**
 1. Click "Finish".
@@ -158,8 +157,8 @@ Nothing happens, the user stays on the Overview page.
 
 ---
 
-<a id="bug-42"></a>
-### BUG-42 – The cart is not cleared on logout – the next user inherits the previous user's cart
+<a id="bug-41"></a>
+### BUG-41 – The cart is not cleared on logout – the next user inherits the previous user's cart
 
 | | |
 |---|---|
@@ -193,8 +192,8 @@ The cart contains the 3 products of error_user (badge **3**). The cart is stored
 
 ---
 
-<a id="bug-46"></a>
-### BUG-46 – Adding the non-existent product crashes the checkout (blank Overview page)
+<a id="bug-45"></a>
+### BUG-45 – Adding the non-existent product crashes the checkout (blank Overview page)
 
 | | |
 |---|---|
@@ -206,7 +205,7 @@ The cart contains the 3 products of error_user (badge **3**). The cart is stored
 | **Status** | Open |
 
 **Preconditions**
-- Follow BUG-45.
+- Follow BUG-44.
 
 **Steps to reproduce**
 1. Click "Add to cart" on the "ITEM NOT FOUND" page.
@@ -229,8 +228,8 @@ The badge shows **1** but the cart page is empty; the Checkout Overview renders 
 
 ---
 
-<a id="bug-59"></a>
-### BUG-59 – /inventory-long.html: size variants in the cart crash the checkout (blank Overview)
+<a id="bug-58"></a>
+### BUG-58 – /inventory-long.html: size variants in the cart crash the checkout (blank Overview)
 
 | | |
 |---|---|
@@ -242,7 +241,7 @@ The badge shows **1** but the cart page is empty; the Checkout Overview renders 
 | **Status** | Open |
 
 **Preconditions**
-- Follow BUG-58.
+- Follow BUG-57.
 
 **Steps to reproduce**
 1. Click "Checkout", enter `John` / `Tester` / `1051`, click "Continue".
@@ -498,8 +497,8 @@ Every way into the details page is broken for this user.
 
 ---
 
-<a id="bug-23"></a>
-### BUG-23 – error_user: 3 of 6 "Add to cart" buttons throw an error
+<a id="bug-22"></a>
+### BUG-22 – error_user: 3 of 6 "Add to cart" buttons throw an error
 
 | | |
 |---|---|
@@ -534,8 +533,8 @@ Half of the catalogue cannot be bought.
 
 ---
 
-<a id="bug-24"></a>
-### BUG-24 – error_user: "Remove" throws an error and nothing is removed
+<a id="bug-23"></a>
+### BUG-23 – error_user: "Remove" throws an error and nothing is removed
 
 | | |
 |---|---|
@@ -569,8 +568,8 @@ Products cannot be removed.
 
 ---
 
-<a id="bug-25"></a>
-### BUG-25 – error_user: Add/Remove on the product details pages throw errors
+<a id="bug-24"></a>
+### BUG-24 – error_user: Add/Remove on the product details pages throw errors
 
 | | |
 |---|---|
@@ -599,14 +598,14 @@ Bolt T-Shirt, Fleece Jacket and Red T-Shirt cannot be added; "Remove" never work
 `Failed to add item to the cart.` / `Failed to remove item from cart.`
 
 **Impact**  
-Same defect as BUG-23/24 on a second screen.
+Same defect as BUG-22/24 on a second screen.
 
 [↑ Back to overview](#overview)
 
 ---
 
-<a id="bug-26"></a>
-### BUG-26 – error_user: nothing can be typed into the Last Name field
+<a id="bug-25"></a>
+### BUG-25 – error_user: nothing can be typed into the Last Name field
 
 | | |
 |---|---|
@@ -641,8 +640,8 @@ Required customer data cannot be entered.
 
 ---
 
-<a id="bug-27"></a>
-### BUG-27 – error_user: Last Name validation is skipped – Continue works with an empty Last Name
+<a id="bug-26"></a>
+### BUG-26 – error_user: Last Name validation is skipped – Continue works with an empty Last Name
 
 | | |
 |---|---|
@@ -654,7 +653,7 @@ Required customer data cannot be entered.
 | **Status** | Open |
 
 **Preconditions**
-- Follow BUG-26 (Last Name is empty).
+- Follow BUG-25 (Last Name is empty).
 
 **Steps to reproduce**
 1. Click "Continue".
@@ -672,8 +671,8 @@ An order can be created with incomplete customer data.
 
 ---
 
-<a id="bug-47"></a>
-### BUG-47 – An empty cart can be ordered
+<a id="bug-46"></a>
+### BUG-46 – An empty cart can be ordered
 
 | | |
 |---|---|
@@ -706,8 +705,8 @@ Empty orders reach the order system.
 
 ---
 
-<a id="bug-51"></a>
-### BUG-51 – The "Your Information" step can be skipped – orders without customer data via direct URL
+<a id="bug-50"></a>
+### BUG-50 – The "Your Information" step can be skipped – orders without customer data via direct URL
 
 | | |
 |---|---|
@@ -736,14 +735,14 @@ The Overview page opens and the order is completed ("Thank you for your order!")
 Orders without shipping data; the checkout steps are not enforced.
 
 **Evidence / notes**  
-The PDF receipt of such an order has no "Ship to" section (BUG-54).
+The PDF receipt of such an order has no "Ship to" section (BUG-53).
 
 [↑ Back to overview](#overview)
 
 ---
 
-<a id="bug-58"></a>
-### BUG-58 – /inventory-long.html: added size variants are not shown in the cart
+<a id="bug-57"></a>
+### BUG-57 – /inventory-long.html: added size variants are not shown in the cart
 
 | | |
 |---|---|
@@ -1099,8 +1098,8 @@ Every route to the Products page is slow (root cause: the Products page itself).
 
 ---
 
-<a id="bug-22"></a>
-### BUG-22 – error_user: every sort option shows the alert "Sorting is broken!"
+<a id="bug-21"></a>
+### BUG-21 – error_user: every sort option shows the alert "Sorting is broken!"
 
 | | |
 |---|---|
@@ -1130,8 +1129,8 @@ Sorting is unusable; the alert blocks the page.
 
 ---
 
-<a id="bug-29"></a>
-### BUG-29 – error_user: product descriptions are missing on the details pages
+<a id="bug-28"></a>
+### BUG-28 – error_user: product descriptions are missing on the details pages
 
 | | |
 |---|---|
@@ -1164,8 +1163,8 @@ Users cannot read the product information.
 
 ---
 
-<a id="bug-30"></a>
-### BUG-30 – error_user: "Generate PDF order" button missing and "Back Home" misplaced on the Complete page
+<a id="bug-29"></a>
+### BUG-29 – error_user: "Generate PDF order" button missing and "Back Home" misplaced on the Complete page
 
 | | |
 |---|---|
@@ -1178,7 +1177,7 @@ Users cannot read the product information.
 
 **Preconditions**
 - Log in at https://www.saucedemo.com as `error_user` (password `secret_sauce`).
-- Because Finish does not work (BUG-28), open https://www.saucedemo.com/checkout-complete.html directly.
+- Because Finish does not work (BUG-27), open https://www.saucedemo.com/checkout-complete.html directly.
 
 **Steps to reproduce**
 1. Compare the page with the Complete page of standard_user.
@@ -1199,8 +1198,8 @@ Found with the automatic baseline comparison.
 
 ---
 
-<a id="bug-31"></a>
-### BUG-31 – error_user: the hidden page /inventory-long.html has the same defects
+<a id="bug-30"></a>
+### BUG-30 – error_user: the hidden page /inventory-long.html has the same defects
 
 | | |
 |---|---|
@@ -1234,8 +1233,8 @@ The defects affect every product list.
 
 ---
 
-<a id="bug-32"></a>
-### BUG-32 – visual_user: product prices are wrong and change on every render
+<a id="bug-31"></a>
+### BUG-31 – visual_user: product prices are wrong and change on every render
 
 | | |
 |---|---|
@@ -1270,8 +1269,8 @@ Screenshot: [`../evidence/visual_user-products-page.jpg`](../evidence/visual_use
 
 ---
 
-<a id="bug-34"></a>
-### BUG-34 – visual_user: sorting by price looks wrong because the displayed prices differ from the real ones
+<a id="bug-33"></a>
+### BUG-33 – visual_user: sorting by price looks wrong because the displayed prices differ from the real ones
 
 | | |
 |---|---|
@@ -1302,8 +1301,8 @@ Users cannot trust the sorting.
 
 ---
 
-<a id="bug-35"></a>
-### BUG-35 – visual_user: prices on the Products page differ from the prices in the cart
+<a id="bug-34"></a>
+### BUG-34 – visual_user: prices on the Products page differ from the prices in the cart
 
 | | |
 |---|---|
@@ -1334,8 +1333,8 @@ Price mismatch between pages – customers may feel deceived.
 
 ---
 
-<a id="bug-40"></a>
-### BUG-40 – visual_user: the "Checkout" button on the Cart page is moved into the header
+<a id="bug-39"></a>
+### BUG-39 – visual_user: the "Checkout" button on the Cart page is moved into the header
 
 | | |
 |---|---|
@@ -1370,8 +1369,8 @@ Found with the automatic baseline comparison.
 
 ---
 
-<a id="bug-45"></a>
-### BUG-45 – A non-existent product id shows an "ITEM NOT FOUND" page with an active "Add to cart" button
+<a id="bug-44"></a>
+### BUG-44 – A non-existent product id shows an "ITEM NOT FOUND" page with an active "Add to cart" button
 
 | | |
 |---|---|
@@ -1395,14 +1394,14 @@ An error / not-found page without purchase options.
 A product page "ITEM NOT FOUND" with a placeholder text, the price **"$√-1"** and an active "Add to cart" button.
 
 **Impact**  
-Leads directly to BUG-46.
+Leads directly to BUG-45.
 
 [↑ Back to overview](#overview)
 
 ---
 
-<a id="bug-49"></a>
-### BUG-49 – Checkout accepts customer data that consists only of spaces
+<a id="bug-48"></a>
+### BUG-48 – Checkout accepts customer data that consists only of spaces
 
 | | |
 |---|---|
@@ -1435,8 +1434,8 @@ Orders without real customer data.
 
 ---
 
-<a id="bug-52"></a>
-### BUG-52 – The order confirmation page can be opened without an order
+<a id="bug-51"></a>
+### BUG-51 – The order confirmation page can be opened without an order
 
 | | |
 |---|---|
@@ -1466,8 +1465,8 @@ Misleading confirmation.
 
 ---
 
-<a id="bug-57"></a>
-### BUG-57 – /inventory-long.html: size variants open "ITEM NOT FOUND"
+<a id="bug-56"></a>
+### BUG-56 – /inventory-long.html: size variants open "ITEM NOT FOUND"
 
 | | |
 |---|---|
@@ -1498,8 +1497,8 @@ Variants have no details page.
 
 ---
 
-<a id="bug-61"></a>
-### BUG-61 – Unknown URLs show a completely blank page instead of a 404 page
+<a id="bug-60"></a>
+### BUG-60 – Unknown URLs show a completely blank page instead of a 404 page
 
 | | |
 |---|---|
@@ -1529,8 +1528,8 @@ Users are stuck and must edit the URL manually.
 
 ---
 
-<a id="bug-62"></a>
-### BUG-62 – The session always expires 10 minutes after login, even while the user is active
+<a id="bug-61"></a>
+### BUG-61 – The session always expires 10 minutes after login, even while the user is active
 
 | | |
 |---|---|
@@ -1561,8 +1560,8 @@ Active users lose their session during checkout.
 
 ---
 
-<a id="bug-63"></a>
-### BUG-63 – The cart is not cleared when the session expires
+<a id="bug-62"></a>
+### BUG-62 – The cart is not cleared when the session expires
 
 | | |
 |---|---|
@@ -1586,7 +1585,7 @@ Active users lose their session during checkout.
 The cart is cleared together with the session.
 
 **Actual result**  
-The cart stays in `localStorage` and is inherited by the next user (see BUG-42).
+The cart stays in `localStorage` and is inherited by the next user (see BUG-41).
 
 **Impact**  
 Data leak between users.
@@ -1664,40 +1663,8 @@ Found with the automatic baseline comparison (element positions and sizes vs. st
 
 ---
 
-<a id="bug-21"></a>
-### BUG-21 – performance_glitch_user: Dynamic Catalog › Spinner loads ~1 s slower
-
-| | |
-|---|---|
-| **Severity** | 🟢 Low |
-| **Priority** | P3 – fix when possible |
-| **User(s)** | performance_glitch_user |
-| **Component** | Dynamic Catalog › Spinner |
-| **Test case** | 6 Special Users › Verify the application with performance_glitch_user |
-| **Status** | Open |
-
-**Preconditions**
-- Log in at https://www.saucedemo.com as `performance_glitch_user` (password `secret_sauce`).
-
-**Steps to reproduce**
-1. Open the side menu › "Dynamic Catalog" › "Spinner".
-2. Measure until the products appear.
-
-**Expected result**  
-About the same as for standard_user (~1.9 s).
-
-**Actual result**  
-**~2.95 s**, about 1 s slower.
-
-**Impact**  
-Minor performance degradation.
-
-[↑ Back to overview](#overview)
-
----
-
-<a id="bug-33"></a>
-### BUG-33 – visual_user: some prices are shown with only one decimal
+<a id="bug-32"></a>
+### BUG-32 – visual_user: some prices are shown with only one decimal
 
 | | |
 |---|---|
@@ -1727,8 +1694,8 @@ Unprofessional price display.
 
 ---
 
-<a id="bug-36"></a>
-### BUG-36 – visual_user: Sauce Labs Backpack shows a wrong image
+<a id="bug-35"></a>
+### BUG-35 – visual_user: Sauce Labs Backpack shows a wrong image
 
 | | |
 |---|---|
@@ -1761,8 +1728,8 @@ Screenshot: [`../evidence/visual_user-products-page.jpg`](../evidence/visual_use
 
 ---
 
-<a id="bug-37"></a>
-### BUG-37 – visual_user: the cart icon is misplaced on every page
+<a id="bug-36"></a>
+### BUG-36 – visual_user: the cart icon is misplaced on every page
 
 | | |
 |---|---|
@@ -1796,8 +1763,8 @@ Screenshot: [`../evidence/visual_user-products-page.jpg`](../evidence/visual_use
 
 ---
 
-<a id="bug-38"></a>
-### BUG-38 – visual_user: two product names are right-aligned
+<a id="bug-37"></a>
+### BUG-37 – visual_user: two product names are right-aligned
 
 | | |
 |---|---|
@@ -1827,8 +1794,8 @@ Inconsistent layout.
 
 ---
 
-<a id="bug-39"></a>
-### BUG-39 – visual_user: the "Add to cart" button of the 6th product sticks out of its card
+<a id="bug-38"></a>
+### BUG-38 – visual_user: the "Add to cart" button of the 6th product sticks out of its card
 
 | | |
 |---|---|
@@ -1859,8 +1826,8 @@ Broken layout.
 
 ---
 
-<a id="bug-41"></a>
-### BUG-41 – visual_user: the hidden page /inventory-long.html has the same visual defects
+<a id="bug-40"></a>
+### BUG-40 – visual_user: the hidden page /inventory-long.html has the same visual defects
 
 | | |
 |---|---|
@@ -1890,8 +1857,8 @@ Visual defects on every list.
 
 ---
 
-<a id="bug-43"></a>
-### BUG-43 – Footer: "Terms of Service" and "Privacy Policy" are not links
+<a id="bug-42"></a>
+### BUG-42 – Footer: "Terms of Service" and "Privacy Policy" are not links
 
 | | |
 |---|---|
@@ -1921,8 +1888,8 @@ Legal information is not reachable.
 
 ---
 
-<a id="bug-44"></a>
-### BUG-44 – Accessibility: the pages have no <h1> heading
+<a id="bug-43"></a>
+### BUG-43 – Accessibility: the pages have no <h1> heading
 
 | | |
 |---|---|
@@ -1952,8 +1919,8 @@ Screen reader users cannot navigate by headings (WCAG 1.3.1, 2.4.6).
 
 ---
 
-<a id="bug-48"></a>
-### BUG-48 – Inconsistent total format on an empty order ("$0" vs "$0.00")
+<a id="bug-47"></a>
+### BUG-47 – Inconsistent total format on an empty order ("$0" vs "$0.00")
 
 | | |
 |---|---|
@@ -1965,7 +1932,7 @@ Screen reader users cannot navigate by headings (WCAG 1.3.1, 2.4.6).
 | **Status** | Open |
 
 **Preconditions**
-- Follow BUG-47 up to the Overview page.
+- Follow BUG-46 up to the Overview page.
 
 **Steps to reproduce**
 1. Check Item total and Total.
@@ -1983,8 +1950,8 @@ Cosmetic.
 
 ---
 
-<a id="bug-50"></a>
-### BUG-50 – Checkout fields have no length limit
+<a id="bug-49"></a>
+### BUG-49 – Checkout fields have no length limit
 
 | | |
 |---|---|
@@ -2016,8 +1983,8 @@ Risk of broken layouts and bad data downstream.
 
 ---
 
-<a id="bug-53"></a>
-### BUG-53 – PDF receipt: the file name uses UTC, the receipt shows local time
+<a id="bug-52"></a>
+### BUG-52 – PDF receipt: the file name uses UTC, the receipt shows local time
 
 | | |
 |---|---|
@@ -2049,8 +2016,8 @@ Confusing when receipts are filed.
 
 ---
 
-<a id="bug-54"></a>
-### BUG-54 – PDF receipt of an order placed via the direct URL has no "Ship to" section
+<a id="bug-53"></a>
+### BUG-53 – PDF receipt of an order placed via the direct URL has no "Ship to" section
 
 | | |
 |---|---|
@@ -2062,7 +2029,7 @@ Confusing when receipts are filed.
 | **Status** | Open |
 
 **Preconditions**
-- Place an order via BUG-51 (no customer data).
+- Place an order via BUG-50 (no customer data).
 
 **Steps to reproduce**
 1. Click "Generate PDF order" and open the PDF.
@@ -2074,7 +2041,7 @@ The receipt always contains the shipping data.
 The "Ship to" section is missing.
 
 **Impact**  
-Consequence of BUG-51.
+Consequence of BUG-50.
 
 **Evidence / notes**  
 [`../evidence/sample-order-receipt.pdf`](../evidence/sample-order-receipt.pdf)
@@ -2083,8 +2050,8 @@ Consequence of BUG-51.
 
 ---
 
-<a id="bug-55"></a>
-### BUG-55 – A PDF receipt is generated for an empty order
+<a id="bug-54"></a>
+### BUG-54 – A PDF receipt is generated for an empty order
 
 | | |
 |---|---|
@@ -2096,7 +2063,7 @@ Consequence of BUG-51.
 | **Status** | Open |
 
 **Preconditions**
-- Place an empty order (BUG-47).
+- Place an empty order (BUG-46).
 
 **Steps to reproduce**
 1. Click "Generate PDF order".
@@ -2108,14 +2075,14 @@ No receipt (an empty order should not exist).
 A receipt with no items and **$0.00** totals is downloaded.
 
 **Impact**  
-Consequence of BUG-47.
+Consequence of BUG-46.
 
 [↑ Back to overview](#overview)
 
 ---
 
-<a id="bug-56"></a>
-### BUG-56 – /inventory-long.html: "Test.allTheThings() T-Shirt (Red) (L)" is listed twice
+<a id="bug-55"></a>
+### BUG-55 – /inventory-long.html: "Test.allTheThings() T-Shirt (Red) (L)" is listed twice
 
 | | |
 |---|---|
@@ -2146,8 +2113,8 @@ Duplicate catalogue entry.
 
 ---
 
-<a id="bug-60"></a>
-### BUG-60 – /inventory-long.html: "Back to products" returns to the normal list
+<a id="bug-59"></a>
+### BUG-59 – /inventory-long.html: "Back to products" returns to the normal list
 
 | | |
 |---|---|
@@ -2179,8 +2146,8 @@ The user loses their place.
 
 ---
 
-<a id="bug-64"></a>
-### BUG-64 – Accessibility: keyboard focus is lost after pressing "Add to cart"
+<a id="bug-63"></a>
+### BUG-63 – Accessibility: keyboard focus is lost after pressing "Add to cart"
 
 | | |
 |---|---|
@@ -2212,8 +2179,8 @@ Poor keyboard usability (WCAG 2.4.3 Focus Order).
 
 ---
 
-<a id="bug-65"></a>
-### BUG-65 – Accessibility: no visible focus indicator on the login fields
+<a id="bug-64"></a>
+### BUG-64 – Accessibility: no visible focus indicator on the login fields
 
 | | |
 |---|---|

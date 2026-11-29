@@ -2,7 +2,7 @@
 
 Manual functional, exploratory and UI testing of the [Sauce Demo](https://www.saucedemo.com) web shop with all of its demo users.
 
-![Test steps](https://img.shields.io/badge/test%20steps-186-blue) ![Passed](https://img.shields.io/badge/passed-121-brightgreen) ![Bugs](https://img.shields.io/badge/bugs%20found-65-red) ![Users](https://img.shields.io/badge/users%20covered-5-informational)
+![Test steps](https://img.shields.io/badge/test%20steps-185-blue) ![Passed](https://img.shields.io/badge/passed-121-brightgreen) ![Bugs](https://img.shields.io/badge/bugs%20found-64-red) ![Users](https://img.shields.io/badge/users%20covered-5-informational)
 
 📄 **Start here: [Test Summary Report](TEST-SUMMARY.md)**
 
@@ -13,7 +13,7 @@ Manual functional, exploratory and UI testing of the [Sauce Demo](https://www.sa
 | | |
 |---|---|
 | [`TEST-SUMMARY.md`](TEST-SUMMARY.md) | Scope, approach, results, top bugs, risks and recommendations, on one page |
-| [`bugs/BUG-REPORTS.md`](bugs/BUG-REPORTS.md) | 65 detailed bug reports: severity, user, component, link to the exact test step, numbered steps to reproduce, expected and actual result, console errors, impact and evidence |
+| [`bugs/BUG-REPORTS.md`](bugs/BUG-REPORTS.md) | 64 detailed bug reports: severity, user, component, link to the exact test step, numbered steps to reproduce, expected and actual result, console errors, impact and evidence |
 | [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) | The test case workbook: Summary, 9 test suites, Bugs, Coverage matrix – also [viewable online](https://patrik-qa-dev.github.io/saucedemo-manual-testing/) |
 | [`docs/index.html`](docs/index.html) | Browser view of the workbook with tabs and clickable bug → test step links (published with GitHub Pages) |
 | [`evidence/`](evidence/) | Screenshots, a sample generated PDF receipt and a screen recording of a checkout bug ([`cannot_type.mp4`](evidence/cannot_type.mp4)) |

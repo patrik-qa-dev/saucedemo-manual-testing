@@ -6,13 +6,13 @@
 | **Test round** | Round 1 · 2026-11-28 |
 | **Test type** | Manual functional, exploratory and UI testing |
 | **Environment** | Chromium 156 (64-bit), Windows, desktop viewport (1280×900 for the UI comparison) |
-| **Test basis** | 9 test suites, 186 test steps → [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) |
+| **Test basis** | 9 test suites, 185 test steps → [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) |
 
 ## 1. Result at a glance
 
 | Test steps | Passed | Failed | Bugs found |
 |---:|---:|---:|---:|
-| **186** | **121** | **65** | **65** (🔴 5 Critical · 🟠 15 High · 🟡 25 Medium · 🟢 20 Low) |
+| **185** | **121** | **64** | **64** (🔴 5 Critical · 🟠 15 High · 🟡 25 Medium · 🟢 19 Low) |
 
 **Verdict:** with `standard_user` the main shopping flow works, but the application is **not release-ready**. Several defects affect every user:
 
@@ -55,17 +55,17 @@ Full matrix: tab **Coverage** in the test case workbook (5 users × 18 areas).
 | `problem_user` | ❌ checkout impossible | Broken and stretched images, sorting does nothing, half of the Add/Remove buttons dead, every product link opens the next product, Last Name typed into First Name, doubled totals on the Overview, About → 404 |
 | `error_user` | ❌ order cannot be finished | "Sorting is broken!" alert, Add/Remove throw JS errors, Last Name cannot be typed and its validation is skipped, Finish throws `wa.cesetRart is not a function`, product descriptions and the PDF button missing |
 | `visual_user` | ⚠️ works, looks wrong | Random prices that change on every render (cart and PDF use the real ones), wrong Backpack image, misplaced cart icon, right-aligned names, Add to cart and Checkout buttons out of place |
-| `performance_glitch_user` | ⚠️ works, slow | Every load of the Products page takes ~5.0 s (login included), Spinner page ~1 s slower |
+| `performance_glitch_user` | ⚠️ works, slow | Every load of the Products page takes ~5.0 s (login included) |
 
 ## 5. Top 5 bugs
 
 | ID | Severity | Summary |
 |---|---|---|
-| BUG-46 | 🔴 Critical | A non-existent product (`inventory-item.html?id=99`) can be added to the cart; the Checkout Overview then renders a **blank page** (`Cannot read properties of undefined (reading 'price')`). |
-| BUG-59 | 🔴 Critical | Size variants on the hidden `/inventory-long.html` page break the cart (empty cart, badge 3) and the Checkout Overview (blank page). |
-| BUG-42 | 🔴 Critical | Logout does not clear the cart. **The next user inherits the previous user's cart.** |
-| BUG-51 | 🟠 High | `checkout-step-two.html` can be opened directly. An order can be placed **without any customer data** (all users). |
-| BUG-47 | 🟠 High | An **empty cart can be ordered** ($0.00, "Thank you for your order!", even a PDF receipt). |
+| BUG-45 | 🔴 Critical | A non-existent product (`inventory-item.html?id=99`) can be added to the cart; the Checkout Overview then renders a **blank page** (`Cannot read properties of undefined (reading 'price')`). |
+| BUG-58 | 🔴 Critical | Size variants on the hidden `/inventory-long.html` page break the cart (empty cart, badge 3) and the Checkout Overview (blank page). |
+| BUG-41 | 🔴 Critical | Logout does not clear the cart. **The next user inherits the previous user's cart.** |
+| BUG-50 | 🟠 High | `checkout-step-two.html` can be opened directly. An order can be placed **without any customer data** (all users). |
+| BUG-46 | 🟠 High | An **empty cart can be ordered** ($0.00, "Thank you for your order!", even a PDF receipt). |
 
 Detailed reports with steps to reproduce: [`bugs/BUG-REPORTS.md`](bugs/BUG-REPORTS.md)
 
@@ -80,6 +80,6 @@ Detailed reports with steps to reproduce: [`bugs/BUG-REPORTS.md`](bugs/BUG-REPOR
 
 | File | Content |
 |---|---|
-| [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) | Summary, 9 suites (186 steps), Bugs (65), Coverage matrix |
+| [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) | Summary, 9 suites (185 steps), Bugs (64), Coverage matrix |
 | [`bugs/BUG-REPORTS.md`](bugs/BUG-REPORTS.md) | All bugs, detailed reports for Critical and High |
 | [`evidence/`](evidence/) | Screenshots, a sample PDF receipt and a screen recording of the `problem_user` checkout bug |

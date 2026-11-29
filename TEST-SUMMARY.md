@@ -1,9 +1,9 @@
-# Test Summary Report – Sauce Demo (Round 1)
+# Test Summary Report – Sauce Demo
 
 | | |
 |---|---|
 | **Application** | Sauce Demo – https://www.saucedemo.com (public demo web shop) |
-| **Test round** | Round 1 · 2026-11-28 |
+| **Test date** | 2026-11-28 |
 | **Test type** | Manual functional, exploratory and UI testing |
 | **Environment** | Chromium 156 (64-bit), Windows, desktop viewport (1280×900 for the UI comparison) |
 | **Test plan** | [`TEST-PLAN.md`](TEST-PLAN.md) |
@@ -36,7 +36,7 @@
 - Session handling, page reload, basic keyboard and accessibility checks, console errors
 - **All 5 demo users**: `standard_user`, `problem_user`, `error_user`, `visual_user`, `performance_glitch_user` (+ `locked_out_user` for login)
 
-**Out of scope for this round:** mobile view, Firefox and Safari, and measuring the login time of every user.
+**Out of scope:** mobile view, Firefox and Safari, and measuring the login time of every user.
 
 Full matrix: tab **Coverage** in the test case workbook (5 users × 18 areas).
 

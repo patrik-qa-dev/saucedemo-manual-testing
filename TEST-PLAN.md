@@ -1,9 +1,9 @@
-# Test Plan – Sauce Demo (Round 1)
+# Test Plan – Sauce Demo
 
 | | |
 |---|---|
 | **Application** | Sauce Demo – https://www.saucedemo.com (public demo web shop) |
-| **Test round** | Round 1 · 2026-11-28 |
+| **Test date** | 2026-11-28 |
 | **Test type** | Manual functional, exploratory and UI testing, followed by test automation |
 | **Tester** | Patrik (QA engineer) |
 | **Related documents** | [Test Summary Report](TEST-SUMMARY.md) · [Bug Reports](bugs/BUG-REPORTS.md) · [test case workbook](test-cases/saucedemo-manual-test-cases.xlsx) ([online](https://patrik-qa-dev.github.io/saucedemo-manual-testing/)) |
@@ -38,7 +38,7 @@ The manual test cases are then the basis of the automated regression tests.
 **Users:** `standard_user`, `problem_user`, `error_user`, `visual_user`, `performance_glitch_user`
 (+ `locked_out_user` for the login). The full users × areas matrix (5 × 18) is the **Coverage** tab of the workbook: [coverage matrix](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s11-r1).
 
-**Out of scope for this round:** mobile view, Firefox and Safari, load testing, in-depth security testing, the back end and
+**Out of scope:** mobile view, Firefox and Safari, load testing, in-depth security testing, the back end and
 the API (Sauce Demo is a front-end demo).
 
 ## 3. Approach

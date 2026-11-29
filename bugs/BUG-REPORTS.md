@@ -1,6 +1,6 @@
 # Bug Reports – Sauce Demo
 
-**64 bugs** found in manual test round 1 — 🔴 Critical 5 · 🟠 High 15 · 🟡 Medium 25 · 🟢 Low 19
+**64 bugs** found in manual testing on 2026-11-28 — 🔴 Critical 5 · 🟠 High 15 · 🟡 Medium 25 · 🟢 Low 19
 
 ## Test environment (applies to every report)
 
@@ -16,7 +16,7 @@
 
 **Severity:** 🔴 Critical – blocks the purchase or corrupts data · 🟠 High – a main function is broken · 🟡 Medium – a function works incorrectly, a workaround exists · 🟢 Low – cosmetic or minor
 
-**Status:** all bugs are *Open* (found in round 1, to be re-tested in round 2). **User(s)** lists the users the bug was observed with in this round.
+**Status:** all bugs are *Open* (found on 2026-11-28, to be re-tested after the fixes). **User(s)** lists the users the bug was observed with.
 
 ## Overview
 

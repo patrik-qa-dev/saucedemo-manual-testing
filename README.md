@@ -48,7 +48,7 @@ of its demo users. The test cases and the bugs found here are the basis of the
 
 | Tab | Content |
 |---|---|
-| Summary | Test round, version, platform, status of every suite (auto-calculated), bug count |
+| Summary | Test date, version, platform, status of every suite (auto-calculated), bug count |
 | 1 Login … 5 Logout | Functional test suites. Each step has Expected and Actual results and a Passed/Failed status |
 | 6 Special Users | The same flows with every demo user (bug hunting) |
 | 7 Edge Cases | Invalid data, direct URLs, hidden page, PDF receipt, session and keyboard handling |

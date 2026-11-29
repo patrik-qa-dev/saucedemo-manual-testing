@@ -36,7 +36,7 @@ The manual test cases are then the basis of the automated regression tests.
 | Timing & console | load times, JavaScript errors in the console |
 
 **Users:** `standard_user`, `problem_user`, `error_user`, `visual_user`, `performance_glitch_user`
-(+ `locked_out_user` for the login). The full users × areas matrix (5 × 18) is the **Coverage** tab of the workbook.
+(+ `locked_out_user` for the login). The full users × areas matrix (5 × 18) is the **Coverage** tab of the workbook: [coverage matrix](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s11-r1).
 
 **Out of scope for this round:** mobile view, Firefox and Safari, load testing, in-depth security testing, the back end and
 the API (Sauce Demo is a front-end demo).
@@ -45,7 +45,7 @@ the API (Sauce Demo is a front-end demo).
 
 | Step | Activity | Output |
 |---|---|---|
-| 1. Analyse | Explore the application, its users and routes; identify the risky areas | This test plan, coverage matrix |
+| 1. Analyse | Explore the application, its users and routes; identify the risky areas | This test plan, [coverage matrix](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s11-r1) (Coverage tab of the workbook) |
 | 2. Test design | Test cases per feature (suites 1–5), special users (suite 6), edge cases (suite 7). Expected results describe the **correct** behaviour | Test case workbook (9 suites) |
 | 3. Execution | Every step run with `standard_user`, then the same flows with every special user; actual result and Passed / Failed recorded | Filled-in workbook |
 | 4. Exploratory testing | Hidden page, direct URLs, session and keyboard handling, PDF content | Additional test cases (suite 7) |
@@ -95,6 +95,7 @@ severity and steps to reproduce, and the test summary report is written.
 | Deliverable | File |
 |---|---|
 | Test plan | this document |
+| Coverage matrix | [coverage matrix](https://patrik-qa-dev.github.io/saucedemo-manual-testing/#s11-r1) (Coverage tab of the workbook) |
 | Test cases and results | [`test-cases/saucedemo-manual-test-cases.xlsx`](test-cases/saucedemo-manual-test-cases.xlsx) · [online](https://patrik-qa-dev.github.io/saucedemo-manual-testing/) |
 | Bug reports | [`bugs/BUG-REPORTS.md`](bugs/BUG-REPORTS.md) |
 | Test summary report | [`TEST-SUMMARY.md`](TEST-SUMMARY.md) |
